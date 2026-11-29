@@ -11,15 +11,12 @@
 ## 🛠 Tech Stack
 
 <table width="100%">
-<tr><td width="130" valign="top"><b>Languages</b></td><td valign="top"><img src="images/stack/python.svg" height="24" alt="Python" title="Python">&nbsp; <img src="images/stack/sql.svg" height="24" alt="SQL" title="SQL">&nbsp; <img src="images/stack/java.svg" height="24" alt="Java" title="Java">&nbsp; <img src="images/stack/cpp.svg" height="24" alt="C++" title="C++">&nbsp; <img src="images/stack/javascript.svg" height="24" alt="JavaScript" title="JavaScript">&nbsp; <img src="images/stack/html5.svg" height="24" alt="HTML5" title="HTML5">&nbsp; <img src="images/stack/css3.svg" height="24" alt="CSS3" title="CSS3">&nbsp; <img src="images/stack/dart.svg" height="24" alt="Dart" title="Dart"></td></tr>
-<tr><td width="130" valign="top"><b>AI &amp; ML</b></td><td valign="top"><img src="images/stack/pytorch.svg" height="24" alt="PyTorch" title="PyTorch">&nbsp; <img src="images/stack/tensorflow.svg" height="24" alt="TensorFlow" title="TensorFlow">&nbsp; <img src="images/stack/keras.svg" height="24" alt="Keras" title="Keras">&nbsp; <img src="images/stack/scikit-learn.svg" height="24" alt="scikit-learn" title="scikit-learn">&nbsp; <img src="images/stack/opencv.svg" height="24" alt="OpenCV" title="OpenCV">&nbsp; <img src="images/stack/yolo.svg" height="24" alt="YOLO" title="YOLO">&nbsp; <img src="images/stack/mediapipe.svg" height="24" alt="MediaPipe" title="MediaPipe">&nbsp; <img src="images/stack/hugging-face.svg" height="24" alt="Hugging Face" title="Hugging Face"></td></tr>
-<tr><td width="130" valign="top"><b>Data</b></td><td valign="top"><img src="images/stack/pandas.svg" height="24" alt="Pandas" title="Pandas">&nbsp; <img src="images/stack/numpy.svg" height="24" alt="NumPy" title="NumPy">&nbsp; <img src="images/stack/matplotlib.svg" height="24" alt="Matplotlib" title="Matplotlib">&nbsp; <img src="images/stack/seaborn.svg" height="24" alt="Seaborn" title="Seaborn">&nbsp; <img src="images/stack/plotly.svg" height="24" alt="Plotly" title="Plotly">&nbsp; <img src="images/stack/streamlit.svg" height="24" alt="Streamlit" title="Streamlit">&nbsp; <img src="images/stack/selenium.svg" height="24" alt="Selenium" title="Selenium">&nbsp; <img src="images/stack/beautifulsoup.svg" height="24" alt="BeautifulSoup" title="BeautifulSoup"></td></tr>
-<tr><td width="130" valign="top"><b>Backend</b></td><td valign="top"><img src="images/stack/fastapi.svg" height="24" alt="FastAPI" title="FastAPI">&nbsp; <img src="images/stack/flask.svg" height="24" alt="Flask" title="Flask">&nbsp; <img src="images/stack/nodejs.svg" height="24" alt="Node.js" title="Node.js">&nbsp; <img src="images/stack/apache-tomcat.svg" height="24" alt="Apache Tomcat" title="Apache Tomcat"></td></tr>
-<tr><td width="130" valign="top"><b>Database</b></td><td valign="top"><img src="images/stack/postgresql.svg" height="24" alt="PostgreSQL" title="PostgreSQL">&nbsp; <img src="images/stack/mysql.svg" height="24" alt="MySQL" title="MySQL">&nbsp; <img src="images/stack/sqlite.svg" height="24" alt="SQLite" title="SQLite">&nbsp; <img src="images/stack/sqlalchemy.svg" height="24" alt="SQLAlchemy" title="SQLAlchemy">&nbsp; <img src="images/stack/supabase.svg" height="24" alt="Supabase" title="Supabase"></td></tr>
-<tr><td width="130" valign="top"><b>Frontend &amp; App</b></td><td valign="top"><img src="images/stack/react.svg" height="24" alt="React" title="React">&nbsp; <img src="images/stack/vite.svg" height="24" alt="Vite" title="Vite">&nbsp; <img src="images/stack/flutter.svg" height="24" alt="Flutter" title="Flutter">&nbsp; <img src="images/stack/pyqt5.svg" height="24" alt="PyQt5" title="PyQt5">&nbsp; <img src="images/stack/flet.svg" height="24" alt="Flet" title="Flet"></td></tr>
-<tr><td width="130" valign="top"><b>DevOps</b></td><td valign="top"><img src="images/stack/docker.svg" height="24" alt="Docker" title="Docker">&nbsp; <img src="images/stack/vercel.svg" height="24" alt="Vercel" title="Vercel">&nbsp; <img src="images/stack/render.svg" height="24" alt="Render" title="Render">&nbsp; <img src="images/stack/git.svg" height="24" alt="Git" title="Git">&nbsp; <img src="images/stack/github.svg" height="24" alt="GitHub" title="GitHub">&nbsp; <img src="images/stack/github-actions.svg" height="24" alt="GitHub Actions" title="GitHub Actions"></td></tr>
-<tr><td width="130" valign="top"><b>Dev Environment</b></td><td valign="top"><img src="images/stack/vs-code.svg" height="24" alt="VS Code" title="VS Code">&nbsp; <img src="images/stack/eclipse.svg" height="24" alt="Eclipse" title="Eclipse">&nbsp; <img src="images/stack/jupyter.svg" height="24" alt="Jupyter" title="Jupyter">&nbsp; <img src="images/stack/anaconda.svg" height="24" alt="Anaconda" title="Anaconda">&nbsp; <img src="images/stack/google-colab.svg" height="24" alt="Google Colab" title="Google Colab">&nbsp; <img src="images/stack/linux.svg" height="24" alt="Linux" title="Linux"></td></tr>
-<tr><td width="130" valign="top"><b>Collab &amp; AI</b></td><td valign="top"><img src="images/stack/notion.svg" height="24" alt="Notion" title="Notion">&nbsp; <img src="images/stack/claude.svg" height="24" alt="Claude" title="Claude">&nbsp; <img src="images/stack/chatgpt.svg" height="24" alt="ChatGPT" title="ChatGPT"></td></tr>
+<tr><td width="130" valign="top"><b>Languages</b></td><td valign="top"><img src="images/stack/python.svg" height="24" alt="Python" title="Python"> <img src="images/stack/sql.svg" height="24" alt="SQL" title="SQL"> <img src="images/stack/java.svg" height="24" alt="Java" title="Java"> <img src="images/stack/cpp.svg" height="24" alt="C++" title="C++"> <img src="images/stack/javascript.svg" height="24" alt="JavaScript" title="JavaScript"> <img src="images/stack/html5.svg" height="24" alt="HTML5" title="HTML5"> <img src="images/stack/css3.svg" height="24" alt="CSS3" title="CSS3"> <img src="images/stack/dart.svg" height="24" alt="Dart" title="Dart"></td></tr>
+<tr><td width="130" valign="top"><b>AI &amp; ML</b></td><td valign="top"><img src="images/stack/pytorch.svg" height="24" alt="PyTorch" title="PyTorch"> <img src="images/stack/tensorflow.svg" height="24" alt="TensorFlow" title="TensorFlow"> <img src="images/stack/keras.svg" height="24" alt="Keras" title="Keras"> <img src="images/stack/scikit-learn.svg" height="24" alt="scikit-learn" title="scikit-learn"> <img src="images/stack/opencv.svg" height="24" alt="OpenCV" title="OpenCV"> <img src="images/stack/yolo.svg" height="24" alt="YOLO" title="YOLO"> <img src="images/stack/mediapipe.svg" height="24" alt="MediaPipe" title="MediaPipe"> <img src="images/stack/hugging-face.svg" height="24" alt="Hugging Face" title="Hugging Face"></td></tr>
+<tr><td width="130" valign="top"><b>Data</b></td><td valign="top"><img src="images/stack/pandas.svg" height="24" alt="Pandas" title="Pandas"> <img src="images/stack/numpy.svg" height="24" alt="NumPy" title="NumPy"> <img src="images/stack/matplotlib.svg" height="24" alt="Matplotlib" title="Matplotlib"> <img src="images/stack/seaborn.svg" height="24" alt="Seaborn" title="Seaborn"> <img src="images/stack/plotly.svg" height="24" alt="Plotly" title="Plotly"> <img src="images/stack/streamlit.svg" height="24" alt="Streamlit" title="Streamlit"> <img src="images/stack/selenium.svg" height="24" alt="Selenium" title="Selenium"> <img src="images/stack/beautifulsoup.svg" height="24" alt="BeautifulSoup" title="BeautifulSoup"></td></tr>
+<tr><td width="130" valign="top"><b>Backend &amp; DB</b></td><td valign="top"><img src="images/stack/fastapi.svg" height="24" alt="FastAPI" title="FastAPI"> <img src="images/stack/flask.svg" height="24" alt="Flask" title="Flask"> <img src="images/stack/nodejs.svg" height="24" alt="Node.js" title="Node.js"> <img src="images/stack/apache-tomcat.svg" height="24" alt="Apache Tomcat" title="Apache Tomcat"> <img src="images/stack/postgresql.svg" height="24" alt="PostgreSQL" title="PostgreSQL"> <img src="images/stack/mysql.svg" height="24" alt="MySQL" title="MySQL"> <img src="images/stack/sqlite.svg" height="24" alt="SQLite" title="SQLite"> <img src="images/stack/sqlalchemy.svg" height="24" alt="SQLAlchemy" title="SQLAlchemy"> <img src="images/stack/supabase.svg" height="24" alt="Supabase" title="Supabase"></td></tr>
+<tr><td width="130" valign="top"><b>App &amp; DevOps</b></td><td valign="top"><img src="images/stack/react.svg" height="24" alt="React" title="React"> <img src="images/stack/vite.svg" height="24" alt="Vite" title="Vite"> <img src="images/stack/flutter.svg" height="24" alt="Flutter" title="Flutter"> <img src="images/stack/pyqt5.svg" height="24" alt="PyQt5" title="PyQt5"> <img src="images/stack/flet.svg" height="24" alt="Flet" title="Flet"> <img src="images/stack/docker.svg" height="24" alt="Docker" title="Docker"> <img src="images/stack/vercel.svg" height="24" alt="Vercel" title="Vercel"> <img src="images/stack/render.svg" height="24" alt="Render" title="Render"></td></tr>
+<tr><td width="130" valign="top"><b>Tools</b></td><td valign="top"><img src="images/stack/git.svg" height="24" alt="Git" title="Git"> <img src="images/stack/github.svg" height="24" alt="GitHub" title="GitHub"> <img src="images/stack/github-actions.svg" height="24" alt="GitHub Actions" title="GitHub Actions"> <img src="images/stack/vs-code.svg" height="24" alt="VS Code" title="VS Code"> <img src="images/stack/intellij-idea.svg" height="24" alt="IntelliJ IDEA" title="IntelliJ IDEA"> <img src="images/stack/eclipse.svg" height="24" alt="Eclipse" title="Eclipse"> <img src="images/stack/jupyter.svg" height="24" alt="Jupyter" title="Jupyter"> <img src="images/stack/anaconda.svg" height="24" alt="Anaconda" title="Anaconda"> <img src="images/stack/google-colab.svg" height="24" alt="Google Colab" title="Google Colab"> <img src="images/stack/linux.svg" height="24" alt="Linux" title="Linux"> <img src="images/stack/notion.svg" height="24" alt="Notion" title="Notion"> <img src="images/stack/claude.svg" height="24" alt="Claude" title="Claude"> <img src="images/stack/chatgpt.svg" height="24" alt="ChatGPT" title="ChatGPT"></td></tr>
 </table>
 
 ---
@@ -64,6 +61,22 @@
 <tr>
 <td width="49%" valign="top">
 
+<a href="https://github.com/Jenny5789/CourtVision"><img src="images/projects/courtvision.jpg" width="100%" alt="CourtVision"></a>
+
+**[CourtVision](https://github.com/Jenny5789/CourtVision)** <sub>&nbsp;Computer Vision · 2026.09</sub>
+
+`YOLO11` `OpenCV` `OpenVINO` `FastAPI` 
+
+**영상 기반 객체 추적 · 분석과 모델 경량화 구현 (컴퓨터 비전)**
+
+- 테니스 경기 영상 선수 추적
+- 영상 좌표를 코트 위치로 바꿔 이동거리 · 속도 · 히트맵 산출
+- INT8 양자화로 모델 경량화
+
+</td>
+<td width="2%"></td>
+<td width="49%" valign="top">
+
 <a href="https://github.com/Jenny5789/hyrox-analysis"><img src="images/projects/hyrox.jpg" width="100%" alt="HYROX 기록 분석"></a>
 
 **[HYROX 기록 분석](https://github.com/Jenny5789/hyrox-analysis)** <sub>&nbsp;Machine Learning · 2026.10</sub>
@@ -72,12 +85,20 @@
 
 **정형 데이터 분석과 머신러닝 모델링 · 검증**
 
-- 대회 기록 9만 건 전처리와 탐색적 분석
+- 대회 기록 전처리와 탐색적 분석
 - K-Means 군집, 후반 기록 회귀, 완주 등급 분류
 - 시즌 단위 분할, 데이터 누수 점검, 기준선 대비 검증
 
 </td>
-<td width="2%"></td>
+</tr>
+</table>
+
+<details>
+<summary><b>More Projects</b></summary>
+<br>
+
+<table width="100%">
+<tr>
 <td width="49%" valign="top">
 
 <a href="https://github.com/Jenny5789/cnn-crop-classifier"><img src="images/projects/crop.jpg" width="100%" alt="작물 이미지 분류"></a>
@@ -91,31 +112,6 @@
 - 작물 3종(고추·배추·오이)을 분류하는 CNN 구현
 - 언더샘플링, 정규화, 증강, Early Stopping 적용
 - Conv 블록 깊이를 바꿔 비교한 실험
-
-</td>
-</tr>
-<tr><td colspan="3">&nbsp;</td></tr>
-</table>
-
-<details>
-<summary><b>More Projects</b></summary>
-<br>
-
-<table width="100%">
-<tr>
-<td width="49%" valign="top">
-
-<a href="https://github.com/Jenny5789/CourtVision"><img src="images/projects/courtvision.jpg" width="100%" alt="CourtVision"></a>
-
-**[CourtVision](https://github.com/Jenny5789/CourtVision)** <sub>&nbsp;Computer Vision · 2026.09</sub>
-
-`YOLO11` `OpenCV` `OpenVINO` `FastAPI` 
-
-**영상 기반 객체 추적 · 분석과 모델 경량화 구현 (컴퓨터 비전)**
-
-- 테니스 경기 영상 선수 추적 (YOLO11n, BoT-SORT)
-- 영상 좌표를 코트 위치로 바꿔 이동거리 · 속도 · 히트맵 산출
-- INT8 양자화로 모델 경량화
 
 </td>
 <td width="2%"></td>
@@ -172,7 +168,6 @@
 </table>
 
 </details>
-
 ---
 
 
