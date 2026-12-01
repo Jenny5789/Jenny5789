@@ -43,24 +43,6 @@
 <td width="2%"></td>
 <td width="49%" valign="top">
 
-<a href="https://github.com/Jenny5789/SPORTORY"><img src="images/projects/sportory.jpg" width="100%" alt="SPORTORY"></a>
-
-**[SPORTORY](https://github.com/Jenny5789/SPORTORY)** <sub>&nbsp;Data Pipeline · Full-stack · 2026.09</sub>
-
-`Selenium` `PostgreSQL` `FastAPI` `React` `Gemini` 
-
-**웹 데이터 수집 · 정제 파이프라인과 웹 서비스 구현 · 배포**
-
-- ATP 선수 기록과 Biography를 제공하는 웹 서비스
-- 브라우저 자동화로 수집, 정제 후 DB에 저장, 정기 자동 실행
-- 원문이 바뀐 Biography만 Gemini로 영한 번역
-
-</td>
-</tr>
-<tr><td colspan="3">&nbsp;</td></tr>
-<tr>
-<td width="49%" valign="top">
-
 <a href="https://github.com/Jenny5789/CourtVision"><img src="images/projects/courtvision.jpg" width="100%" alt="CourtVision"></a>
 
 **[CourtVision](https://github.com/Jenny5789/CourtVision)** <sub>&nbsp;Computer Vision · 2026.09</sub>
@@ -72,6 +54,24 @@
 - 테니스 경기 영상 선수 추적
 - 영상 좌표를 코트 위치로 바꿔 이동거리 · 속도 · 히트맵 산출
 - INT8 양자화로 모델 경량화
+
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+<tr>
+<td width="49%" valign="top">
+
+<a href="https://github.com/Jenny5789/SPORTORY"><img src="images/projects/sportory.jpg" width="100%" alt="SPORTORY"></a>
+
+**[SPORTORY](https://github.com/Jenny5789/SPORTORY)** <sub>&nbsp;Data Pipeline · Full-stack · 2026.09</sub>
+
+`Selenium` `PostgreSQL` `FastAPI` `React` `Gemini` 
+
+**웹 데이터 수집 · 정제 파이프라인과 웹 서비스 구현 · 배포**
+
+- ATP 선수 기록과 Biography를 제공하는 웹 서비스
+- 브라우저 자동화로 수집, 정제 후 DB에 저장, 정기 자동 실행
+- 원문이 바뀐 Biography만 Gemini로 영한 번역
 
 </td>
 <td width="2%"></td>
@@ -168,8 +168,6 @@
 </table>
 
 </details>
----
-
 
 ## 🧩 Mini Projects
 
@@ -238,8 +236,8 @@
 **데스크톱 앱 구현**
 
 - Flet으로 만든 데스크톱 앱 6종
-- UP-DOWN, 가위바위보, 연락처, 계산기, 볼링, POS
-- 이벤트 → 상태 관리 → 클래스 → DB 연동 순으로 학습
+- 이벤트 → 상태 관리 → 클래스 → DB 연동
+- 대표 앱: 편의점 POS · 관리자 시스템 (SQLite)
 
 </td>
 <td width="33%" valign="top">
@@ -254,7 +252,7 @@
 
 - 얼굴 사진을 12가지 테마의 AI 이미지로 변환하는 웹 서비스
 - 외부 AI API(PhotoMaker) 호출, 생성 완료까지 상태 확인
-- Render에 배포해 운영
+- Render에 배포
 
 </td>
 <td width="33%" valign="top">
