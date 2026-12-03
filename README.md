@@ -33,10 +33,10 @@
 
 `SAM2` `AnyDoor` `PyTorch` `FastAPI` `React` 
 
-**사용자 제공 배경과 객체의 합성 이미지 생성 구현 (생성형 AI · AI 모델 연동)**
+**사용자 제공 배경과 객체의 합성 이미지 생성 구현**
 
 - 상의 착용 모습을 미리 보여 주는 가상 피팅 웹 서비스
-- 담당: 총괄 · 백엔드 · DB 설계 · 이미지 처리 파이프라인
+- 담당: 백엔드 · DB 설계 · 이미지 처리 파이프라인
 - 미래내일일경험 기업 연계 프로젝트
 
 </td>
@@ -47,13 +47,13 @@
 
 **[CourtVision](https://github.com/Jenny5789/CourtVision)** <sub>&nbsp;Computer Vision · 2026.09</sub>
 
-`YOLO11` `OpenCV` `OpenVINO` `FastAPI` 
+`YOLO26` `OpenCV` `OpenVINO` `FastAPI` 
 
-**영상 기반 객체 추적 · 분석과 모델 경량화 구현 (컴퓨터 비전)**
+**영상 기반 객체 추적 · 분석과 모델 경량화 구현**
 
 - 테니스 경기 영상 선수 추적
 - 영상 좌표를 코트 위치로 바꿔 이동거리 · 속도 · 히트맵 산출
-- INT8 양자화로 모델 경량화
+- 국내 테니스 대회 일정을 한곳에 모아 원문 링크 제공
 
 </td>
 </tr>
@@ -77,6 +77,46 @@
 <td width="2%"></td>
 <td width="49%" valign="top">
 
+<a href="https://github.com/Jenny5789/angle-based-squat-counter"><img src="images/projects/squat.jpg" width="100%" alt="스쿼트 카운터"></a>
+
+**[스쿼트 카운터](https://github.com/Jenny5789/angle-based-squat-counter)** <sub>&nbsp;Pose Estimation · 2026.06</sub>
+
+`YOLO26 Pose` `OpenCV` `Flask` `Docker` 
+
+**자세 추정 기반 동작 판정 웹 서비스 구현**
+
+- HYROX 월볼 스쿼트 깊이를 웹캠 영상으로 판정, 횟수 자동 카운트
+- 관절 좌표로 앉음 · 일어섬을 구분해 중복 카운트 방지
+- 심판 모드와 선수 모드 화면 제공
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More Projects</b></summary>
+<br>
+
+<table width="100%">
+<tr>
+<td width="49%" valign="top">
+
+<a href="https://github.com/Jenny5789/illegal-parking-detection"><img src="images/projects/parking.jpg" width="100%" alt="CCTV 불법주정차 탐지"></a>
+
+**[CCTV 불법주정차 탐지](https://github.com/Jenny5789/illegal-parking-detection)** <sub>&nbsp;Object Tracking · 2026.08</sub>
+
+`YOLOv8` `DeepSORT` `Streamlit` 
+
+**영상 객체 탐지 · 추적 서비스 구현**
+
+- CCTV 영상에서 불법주정차를 자동 탐지하는 웹 앱
+- 차량 탐지 · 추적 후 지정 구역(ROI)에서 정차 판정
+- 가림, 카메라 흔들림 등 예외 상황을 로그로 진단 · 개선
+
+</td>
+<td width="2%"></td>
+<td width="49%" valign="top">
+
 <a href="https://github.com/Jenny5789/hyrox-analysis"><img src="images/projects/hyrox.jpg" width="100%" alt="HYROX 기록 분석"></a>
 
 **[HYROX 기록 분석](https://github.com/Jenny5789/hyrox-analysis)** <sub>&nbsp;Machine Learning · 2026.10</sub>
@@ -91,13 +131,7 @@
 
 </td>
 </tr>
-</table>
-
-<details>
-<summary><b>More Projects</b></summary>
-<br>
-
-<table width="100%">
+<tr><td colspan="3">&nbsp;</td></tr>
 <tr>
 <td width="49%" valign="top">
 
@@ -112,40 +146,6 @@
 - 작물 3종(고추·배추·오이)을 분류하는 CNN 구현
 - 언더샘플링, 정규화, 증강, Early Stopping 적용
 - Conv 블록 깊이를 바꿔 비교한 실험
-
-</td>
-<td width="2%"></td>
-<td width="49%" valign="top">
-
-<a href="https://github.com/Jenny5789/illegal-parking-detection"><img src="images/projects/parking.jpg" width="100%" alt="CCTV 불법주정차 탐지"></a>
-
-**[CCTV 불법주정차 탐지](https://github.com/Jenny5789/illegal-parking-detection)** <sub>&nbsp;Object Tracking · 2026.08</sub>
-
-`YOLOv8` `DeepSORT` `Streamlit` 
-
-**영상 객체 탐지 · 추적 서비스 구현 (컴퓨터 비전)**
-
-- CCTV 영상에서 불법주정차를 자동 탐지하는 웹 앱
-- 차량 탐지 · 추적 후 지정 구역(ROI)에서 정차 판정
-- 가림, 카메라 흔들림 등 예외 상황을 로그로 진단 · 개선
-
-</td>
-</tr>
-<tr><td colspan="3">&nbsp;</td></tr>
-<tr>
-<td width="49%" valign="top">
-
-<a href="https://github.com/Jenny5789/hangang-water-quality"><img src="images/projects/hangang.jpg" width="100%" alt="한강 수질 분석"></a>
-
-**[한강 수질 분석](https://github.com/Jenny5789/hangang-water-quality)** <sub>&nbsp;Data Analysis · 2026.06</sub>
-
-`Pandas` `Plotly` `Streamlit` 
-
-**공공 데이터 분석과 시각화 대시보드 구현**
-
-- 한강 5개 측정소 36개월 수질 EDA · 시계열 분석
-- 수질 등급 기준으로 지점별 · 계절별 비교
-- 하류에 영양염(TN · TP) 누적 확인
 
 </td>
 <td width="2%"></td>
