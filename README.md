@@ -91,14 +91,24 @@
 
 </td>
 </tr>
-</table>
-
-<details>
-<summary><b>More Projects</b></summary>
-<br>
-
-<table width="100%">
+<tr><td colspan="3">&nbsp;</td></tr>
 <tr>
+<td width="49%" valign="top">
+
+<a href="https://github.com/Jenny5789/Team_SignBridge"><img src="images/projects/signbridge.jpg" width="100%" alt="SignBridge"></a>
+
+**[SignBridge](https://github.com/Jenny5789/Team_SignBridge)** <sub>&nbsp;Gesture Recognition · 2026.05 ~ 2026.06 · 4인 팀</sub>
+
+`MediaPipe` `PyTorch` `OpenCV` `Flask` `Docker`
+
+**손동작 인식 기반 실시간 번역 웹 서비스 구현**
+
+- 웹캠 수어를 인식해 여러 언어 자막과 음성으로 제공
+- 제스처 · 숫자 · 한글 자모 인식 모드 제공
+- 팀 프로젝트 이후 화면 개선 · 체험 모드 추가
+
+</td>
+<td width="2%"></td>
 <td width="49%" valign="top">
 
 <a href="https://github.com/Jenny5789/illegal-parking-detection"><img src="images/projects/parking.jpg" width="100%" alt="CCTV 불법주정차 탐지"></a>
@@ -114,7 +124,15 @@
 - 가림, 카메라 흔들림 등 예외 상황을 로그로 진단 · 개선
 
 </td>
-<td width="2%"></td>
+</tr>
+</table>
+
+<details>
+<summary><b>More Projects</b></summary>
+<br>
+
+<table width="100%">
+<tr>
 <td width="49%" valign="top">
 
 <a href="https://github.com/Jenny5789/hyrox-analysis"><img src="images/projects/hyrox.jpg" width="100%" alt="HYROX 기록 분석"></a>
@@ -130,9 +148,7 @@
 - 시즌 단위 분할, 데이터 누수 점검, 기준선 대비 검증
 
 </td>
-</tr>
-<tr><td colspan="3">&nbsp;</td></tr>
-<tr>
+<td width="2%"></td>
 <td width="49%" valign="top">
 
 <a href="https://github.com/Jenny5789/cnn-crop-classifier"><img src="images/projects/crop.jpg" width="100%" alt="작물 이미지 분류"></a>
@@ -148,7 +164,9 @@
 - Conv 블록 깊이를 바꿔 비교한 실험
 
 </td>
-<td width="2%"></td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+<tr>
 <td width="49%" valign="top">
 
 <a href="https://github.com/Jenny5789/web/tree/main/korea_travel"><img src="images/projects/walk.jpg" width="100%" alt="산책 ON"></a>
@@ -164,6 +182,8 @@
 - 카카오맵 경로 표시, 거리 · 소요 시간 계산
 
 </td>
+<td width="2%"></td>
+<td width="49%"></td>
 </tr>
 </table>
 
