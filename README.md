@@ -53,7 +53,7 @@
 
 - 테니스 경기 영상 선수 추적
 - 영상 좌표를 코트 위치로 바꿔 이동거리 · 속도 · 히트맵 산출
-- 국내 테니스 대회 일정을 한곳에 모아 원문 링크 제공
+- 모델을 작게 만드는 경량화(INT8) 실험 진행
 
 </td>
 </tr>
@@ -79,7 +79,7 @@
 
 <a href="https://github.com/Jenny5789/angle-based-squat-counter"><img src="images/projects/squat.jpg" width="100%" alt="스쿼트 카운터"></a>
 
-**[스쿼트 카운터](https://github.com/Jenny5789/angle-based-squat-counter)** <sub>&nbsp;Pose Estimation · 2026.06</sub>
+**[스쿼트 카운터](https://github.com/Jenny5789/angle-based-squat-counter)** <sub>&nbsp;Computer Vision · 2026.06</sub>
 
 `YOLO26 Pose` `OpenCV` `Flask` `Docker` 
 
@@ -199,12 +199,7 @@
 
 **[Student Manager](https://github.com/Jenny5789/student_manager)** <sub>&nbsp;2026.06</sub>
 
-`PyQt5` `SQLite` 
-
-**DB 연동 데스크톱 앱 구현**
-
-- 학생 · 성적을 관리하는 데스크톱 앱
-- 성적 일괄 저장을 트랜잭션으로 처리, 롤백
+학생 · 성적을 관리하는 데스크톱 앱
 
 </td>
 <td width="33%" valign="top">
@@ -213,12 +208,7 @@
 
 **[Iris KNN 품종 분류](https://github.com/Jenny5789/DL_project/tree/main/flask/iris_knn_flask)** <sub>&nbsp;2026.10</sub>
 
-`scikit-learn` `Flask` `Docker`
-
-**머신러닝 분류 모델 웹 서비스 구현**
-
-- 붓꽃 측정값 4개로 품종 3종을 분류하는 KNN 웹 앱
-- 입력값으로 예측하고 품종별 이미지 출력
+붓꽃 측정값 4개로 품종 3종을 분류하는 KNN 웹 앱
 
 </td>
 <td width="33%" valign="top">
@@ -227,13 +217,7 @@
 
 **[MNIST 손글씨 숫자 인식](https://github.com/Jenny5789/DL_project/tree/main/tensorflow/MNIST)** <sub>&nbsp;2026.10</sub>
 
-`TensorFlow` `Keras` `Flask`
-
-**딥러닝 이미지 인식 웹 서비스 구현**
-
-- 캔버스에 그린 손글씨 숫자를 인식하는 CNN 웹 앱
-- MNIST 6만 장 학습, Conv 2층 + Dense 구조
-- 입력을 28×28로 전처리한 뒤 숫자 · 확률 출력
+캔버스에 그린 손글씨 숫자를 인식하는 CNN 웹 앱
 
 </td>
 </tr>
@@ -249,15 +233,13 @@
 
 <a href="https://github.com/Jenny5789/python/tree/main/flet_projects"><img src="images/mini/mini_flet.jpg" width="100%" alt="Flet Projects"></a>
 
-**[Flet Projects](https://github.com/Jenny5789/python/tree/main/flet_projects)** <sub>&nbsp;2026.03</sub>
+**[Flet Projects](https://github.com/Jenny5789/python/tree/main/flet_projects)** <sub>&nbsp;6종 · 2026.03</sub>
 
-`Python` `Flet` `SQLite`
-
-**데스크톱 앱 구현**
-
-- Flet으로 만든 데스크톱 앱 6종
-- 이벤트 → 상태 관리 → 클래스 → DB 연동
-- 대표 앱: 편의점 POS · 관리자 시스템 (SQLite)
+<table width="100%">
+<tr><td><sub>1. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/up_down_game">업다운 게임</a></sub></td><td><sub>4. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Calculator">숫자 통계 계산기</a></sub></td></tr>
+<tr><td><sub>2. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/RSP_game">가위바위보</a></sub></td><td><sub>5. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Bowling_score">볼링 점수 계산기</a></sub></td></tr>
+<tr><td><sub>3. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/phonenumber_book">전화번호부</a></sub></td><td><sub>6. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/POS_system">마트 포스기</a></sub></td></tr>
+</table>
 
 </td>
 <td width="33%" valign="top">
@@ -266,13 +248,7 @@
 
 **[AI Photo Studio](https://github.com/Jenny5789/photo-ai)** <sub>&nbsp;2026.05</sub>
 
-`Flask` `Replicate API` `Render`
-
-**AI 이미지 변환 웹 서비스 구현 (생성형 AI API 연동)**
-
-- 얼굴 사진을 12가지 테마의 AI 이미지로 변환하는 웹 서비스
-- 외부 AI API(PhotoMaker) 호출, 생성 완료까지 상태 확인
-- Render에 배포
+얼굴 사진을 12가지 테마의 AI 이미지로 변환하는 웹 서비스
 
 </td>
 <td width="33%" valign="top">
@@ -281,16 +257,10 @@
 
 **[대기오염 분석](https://github.com/Jenny5789/Data_Analysis_Study/tree/main/pandas/korea_air_quality_analysis)** <sub>&nbsp;2026.06</sub>
 
-`pandas` `matplotlib` 
-
-**공공 데이터 비교 분석과 시각화**
-
-- 에어코리아 시도별 PM2.5 비교
-- 엑셀 데이터 정제, 전국 평균 대비 시각화
+에어코리아 시도별 PM2.5 비교
 
 </td>
 </tr>
-<tr><td colspan="3">&nbsp;</td></tr>
 <tr>
 <td width="33%" valign="top">
 
@@ -298,12 +268,7 @@
 
 **[Engineering Calculator](https://github.com/Jenny5789/engineering_calculator)** <sub>&nbsp;2026.06</sub>
 
-`Python` `Flet` 
-
-**Python 기본기를 활용한 GUI 계산기 구현**
-
-- Flet GUI 공학용 계산기
-- 정규식으로 수식 전처리, 허용한 함수만 계산
+Flet GUI 공학용 계산기
 
 </td>
 <td width="33%" valign="top">
@@ -312,12 +277,7 @@
 
 **[DFS Maze](https://github.com/Jenny5789/DFS-algorithm-maze)** <sub>&nbsp;2026.06</sub>
 
-`Python` `Flet` 
-
-**자료구조 · 알고리즘 구현과 시각화**
-
-- DFS로 미로 탐색 경로를 단계별로 시각화
-- 스택 자료구조 구현
+DFS로 미로 탐색 경로를 단계별로 시각화
 
 </td>
 <td width="33%" valign="top">
@@ -326,16 +286,10 @@
 
 **[Card Quiz](https://github.com/Jenny5789/card_quiz)** <sub>&nbsp;2026.06</sub>
 
-`Flutter` `Dart` 
-
-**모바일 학습 앱 구현**
-
-- 단어장을 플래시카드로 학습하는 Flutter 앱
-- Provider 상태관리, CRUD, 오답 복습
+단어장을 플래시카드로 학습하는 Flutter 앱
 
 </td>
 </tr>
-<tr><td colspan="3">&nbsp;</td></tr>
 <tr>
 <td width="33%" valign="top">
 
@@ -343,12 +297,7 @@
 
 **[To-Do List](https://github.com/Jenny5789/todo_list)** <sub>&nbsp;2026.06</sub>
 
-`JavaScript` `localStorage` 
-
-**프론트엔드 웹 앱 구현**
-
-- 그룹별 할 일 · 메모를 관리하는 웹 앱
-- localStorage에 저장, 상태별 필터
+그룹별 할 일 · 메모를 관리하는 웹 앱
 
 </td>
 <td width="33%" valign="top">
@@ -357,14 +306,10 @@
 
 **[Prompt Frame Studio](https://github.com/Jenny5789/promptframe-studio)** <sub>&nbsp;2026.11</sub>
 
-`Flask` `Docker` `ComfyUI`
-
-**프롬프트 기반 이미지 생성 웹 앱과 AI 서버 연동 구현 (생성형 AI)**
-
-- 프롬프트와 제외어로 이미지를 생성하는 웹 앱 (Flux 2)
-- Flask 컨테이너가 ComfyUI 서버에 워크플로를 API로 전달
+프롬프트와 제외어로 이미지를 생성하는 웹 앱 (Flux 2)
 
 </td>
+<td width="33%"></td>
 </tr>
 </table>
 
