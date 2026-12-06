@@ -203,7 +203,7 @@
 
 **[Flet Projects](https://github.com/Jenny5789/python/tree/main/flet_projects)** <sub>&nbsp;6종 · 2026.03</sub>
 
-<sub><a href="https://github.com/Jenny5789/python/tree/main/flet_projects/up_down_game">업다운</a> · <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/RSP_game">가위바위보</a><br><a href="https://github.com/Jenny5789/python/tree/main/flet_projects/phonenumber_book">전화번호부</a> · <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Calculator">숫자&nbsp;계산기</a><br><a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Bowling_score">볼링&nbsp;점수</a> · <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/POS_system">마트&nbsp;포스기</a></sub>
+<sub>업다운 · 가위바위보<br>전화번호부 · 숫자&nbsp;계산기<br>볼링&nbsp;점수 · 마트&nbsp;포스기</sub>
 
 </td>
 <td width="25%" valign="top">
