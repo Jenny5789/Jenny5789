@@ -197,7 +197,16 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
+
+<a href="https://github.com/Jenny5789/python/tree/main/flet_projects"><img src="images/mini/mini_flet.jpg" width="100%" alt="Flet Projects"></a>
+
+**[Flet Projects](https://github.com/Jenny5789/python/tree/main/flet_projects)** <sub>&nbsp;6종 · 2026.03</sub>
+
+<sub><a href="https://github.com/Jenny5789/python/tree/main/flet_projects/up_down_game">업다운</a> · <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/RSP_game">가위바위보</a><br><a href="https://github.com/Jenny5789/python/tree/main/flet_projects/phonenumber_book">전화번호부</a> · <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Calculator">숫자&nbsp;계산기</a><br><a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Bowling_score">볼링&nbsp;점수</a> · <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/POS_system">마트&nbsp;포스기</a></sub>
+
+</td>
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/student_manager"><img src="images/mini/mini_student.jpg" width="100%" alt="Student Manager"></a>
 
@@ -206,7 +215,7 @@
 학생 · 성적을 관리하는 데스크톱 앱
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/DL_project/tree/main/flask/iris_knn_flask"><img src="images/mini/mini_iris.jpg" width="100%" alt="Iris KNN 품종 분류"></a>
 
@@ -215,7 +224,7 @@
 붓꽃 측정값 4개로 품종 3종을 분류하는 KNN 웹 앱
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/DL_project/tree/main/tensorflow/MNIST"><img src="images/mini/mini_mnist.jpg" width="100%" alt="MNIST 손글씨 숫자 인식"></a>
 
@@ -233,20 +242,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Jenny5789/python/tree/main/flet_projects"><img src="images/mini/mini_flet.jpg" width="100%" alt="Flet Projects"></a>
-
-**[Flet Projects](https://github.com/Jenny5789/python/tree/main/flet_projects)** <sub>&nbsp;6종 · 2026.03</sub>
-
-<table width="100%">
-<tr><td><sub>1. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/up_down_game">업다운 게임</a></sub></td><td><sub>4. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Calculator">숫자 통계 계산기</a></sub></td></tr>
-<tr><td><sub>2. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/RSP_game">가위바위보</a></sub></td><td><sub>5. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/Bowling_score">볼링 점수 계산기</a></sub></td></tr>
-<tr><td><sub>3. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/phonenumber_book">전화번호부</a></sub></td><td><sub>6. <a href="https://github.com/Jenny5789/python/tree/main/flet_projects/POS_system">마트 포스기</a></sub></td></tr>
-</table>
-
-</td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/photo-ai"><img src="images/mini/mini_photoai.jpg" width="100%" alt="AI Photo Studio"></a>
 
@@ -255,7 +251,7 @@
 얼굴 사진을 12가지 테마의 AI 이미지로 변환하는 웹 서비스
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/Data_Analysis_Study/tree/main/pandas/korea_air_quality_analysis"><img src="images/mini/mini_air.jpg" width="100%" alt="대기오염 분석"></a>
 
@@ -264,9 +260,7 @@
 에어코리아 시도별 PM2.5 비교
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/engineering_calculator"><img src="images/mini/mini_calc.jpg" width="100%" alt="Engineering Calculator"></a>
 
@@ -275,7 +269,7 @@
 Flet GUI 공학용 계산기
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/DFS-algorithm-maze"><img src="images/mini/mini_dfs.jpg" width="100%" alt="DFS Maze"></a>
 
@@ -284,7 +278,9 @@ Flet GUI 공학용 계산기
 DFS로 미로 탐색 경로를 단계별로 시각화
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/card_quiz"><img src="images/mini/mini_cardquiz.jpg" width="100%" alt="Card Quiz"></a>
 
@@ -293,9 +289,7 @@ DFS로 미로 탐색 경로를 단계별로 시각화
 단어장을 플래시카드로 학습하는 Flutter 앱
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/todo_list"><img src="images/mini/mini_todo.jpg" width="100%" alt="To-Do List"></a>
 
@@ -304,7 +298,7 @@ DFS로 미로 탐색 경로를 단계별로 시각화
 그룹별 할 일 · 메모를 관리하는 웹 앱
 
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 
 <a href="https://github.com/Jenny5789/promptframe-studio"><img src="images/mini/mini_promptframe.jpg" width="100%" alt="Prompt Frame Studio"></a>
 
@@ -313,7 +307,7 @@ DFS로 미로 탐색 경로를 단계별로 시각화
 프롬프트와 제외어로 이미지를 생성하는 웹 앱 (Flux 2)
 
 </td>
-<td width="33%"></td>
+<td width="25%"></td>
 </tr>
 </table>
 
