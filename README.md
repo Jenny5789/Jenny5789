@@ -183,7 +183,21 @@
 
 </td>
 <td width="2%"></td>
-<td width="49%"></td>
+<td width="49%" valign="top">
+
+<a href="https://github.com/Jenny5789/This_Way"><img src="images/projects/thisway.jpg" width="100%" alt="THIS WAY"></a>
+
+**[THIS WAY](https://github.com/Jenny5789/This_Way)** <sub>&nbsp;Web · AI Recommendation · 2026.07 · 1인</sub>
+
+`React` `Tailwind CSS` `FastAPI` `SQLite` `Kakao Map API` 
+
+**위치 · 날씨 · 안전 정보를 반영한 산책 · 러닝 코스 추천 웹 서비스 구현**
+
+- 현재 위치 기준 주변 코스를 날씨 · 재난문자 · 도로 인접 여부로 점수화해 추천
+- OpenWeather, 재난안전데이터 API, 카카오맵 연동
+- 담당: 기획 · 디자인 · 프론트엔드 · 백엔드 · DB 설계 전체
+
+</td>
 </tr>
 </table>
 
