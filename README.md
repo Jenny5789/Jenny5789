@@ -282,6 +282,15 @@ DFS로 미로 탐색 경로를 단계별로 시각화
 <tr>
 <td width="25%" valign="top">
 
+<a href="https://github.com/Jenny5789/hangang-water-quality"><img src="images/mini/mini_hangang.jpg" width="100%" alt="한강 수질 오염 분석"></a>
+
+**[한강 수질 오염 분석](https://github.com/Jenny5789/hangang-water-quality)** <sub>&nbsp;2026.06</sub>
+
+한강 수질 데이터를 지점별 · 계절별로 분석하고 대시보드로 시각화
+
+</td>
+<td width="25%" valign="top">
+
 <a href="https://github.com/Jenny5789/card_quiz"><img src="images/mini/mini_cardquiz.jpg" width="100%" alt="Card Quiz"></a>
 
 **[Card Quiz](https://github.com/Jenny5789/card_quiz)** <sub>&nbsp;2026.06</sub>
@@ -307,7 +316,6 @@ DFS로 미로 탐색 경로를 단계별로 시각화
 프롬프트와 제외어로 이미지를 생성하는 웹 앱 (Flux 2)
 
 </td>
-<td width="25%"></td>
 </tr>
 </table>
 
