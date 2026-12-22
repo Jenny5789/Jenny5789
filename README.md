@@ -65,7 +65,7 @@
 
 `Selenium` `PostgreSQL` `FastAPI` `React` `Gemini` 
 
-**웹 데이터 수집 · 정제 파이프라인과 웹 서비스 구현 · 배포**
+**웹 데이터 수집·정제와 서비스 배포**
 
 - ATP 선수 기록과 Biography를 제공하는 웹 서비스
 - 수집 · 정제 · 저장 · Gemini 번역 자동화, 정기 실행
